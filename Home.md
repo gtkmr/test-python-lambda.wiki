@@ -1,0 +1,13 @@
+# TODO
+- AWS Lambdaで利用可能なランタイムの比較（python使うありき）
+- pythonをLambdaで使うときのポイント
+  - [Python Lambda 関数のベストプラクティスに従ってください。](https://docs.aws.amazon.com/ja_jp/lambda/latest/dg/python-handler.html#python-handler-best-practices)
+  - 読み込むライブラリは最小限
+  - レイヤーの活用方法
+  - Powertools
+  - Well-Architected 系
+    - retry/exponential-backoff
+- pythonのポイント
+  - docstring
+  - logging
+  - pyTest
