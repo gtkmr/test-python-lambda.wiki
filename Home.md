@@ -10,6 +10,7 @@
     - ruff 
     - pip-audit
     - pip freeze > requests.txt
+    - pydantic
     - client　エラー処理 [python](https://docs.aws.amazon.com/ja_jp/amazondynamodb/latest/developerguide/programming-with-python.html#programming-with-python-error-handling)
 - pythonのポイント
   - docstring
